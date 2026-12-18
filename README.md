@@ -1,2 +1,6 @@
-# UHI_LA
-Urban Heat Island Predictor is a public web map of Los Angeles that shows which neighborhoods run hottest on summer mornings, a machine learning model that explains why, and a simulated scenario of planting more trees for each tract.
+# Urban Heat Island Predictor for Los Angeles
+
+Machine learning model and web map of summer surface heat across Los Angeles,
+with tree canopy scenarios and an equity overlay.
+
+Work in progress.

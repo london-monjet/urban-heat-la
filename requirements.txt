@@ -1,0 +1,16 @@
+numpy #math 
+pandas 
+geopandas #vector data
+shapely
+pyproj
+rasterio #raster data
+xarray
+rioxarray
+earthengine-api #earth engine
+python-dotenv
+scikit-learn #models
+matplotlib #charts
+requests 
+pytest 
+tzdata
+ipykernel #notebooks 

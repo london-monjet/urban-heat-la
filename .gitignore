@@ -424,3 +424,23 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Virtual environment
+.venv/
+
+# Big or regenerable data (only data/processed is uploaded)
+data/raw/
+data/interim/
+
+# Secrets (API keys, ArcGIS passwords)
+.env
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS clutter
+.DS_Store
+Thumbs.db
