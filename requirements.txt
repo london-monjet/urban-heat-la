@@ -14,3 +14,4 @@ requests
 pytest 
 tzdata
 ipykernel #notebooks 
+pyarrow

@@ -29,3 +29,13 @@ ST_SCALE, ST_OFFSET = 0.00341802, 149.0
 
 SR_SCALE, SR_OFFSET = 0.0000275, -0.2
 #Surface Reflectance = 0 to 1
+
+
+#Study Area and Analysis Grid
+ANALYSIS_CRS = "EPSG:32611" #UTM zone 11N, coords system in meters
+CELL_SIZE_M = 90 #width and height of each grid cell in meters 
+
+CENSUS_YEAR = 2023 #Census boundary year to use
+STATE_FIPS = "06" #California
+COUNTY_FIPS = "037" #Los Angeles County
+CITY_GEOID = "0644000" #City of Los Angeels 

@@ -1,0 +1,8 @@
+{
+  "crs": "EPSG:32611",
+  "cell_size_m": 90,
+  "x_left": 346230,
+  "y_top": 3800610,
+  "ncols": 525,
+  "nrows": 783
+}
