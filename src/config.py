@@ -39,3 +39,7 @@ CENSUS_YEAR = 2023 #Census boundary year to use
 STATE_FIPS = "06" #California
 COUNTY_FIPS = "037" #Los Angeles County
 CITY_GEOID = "0644000" #City of Los Angeels 
+
+#Land surface temp 
+MIN_VALID_FRAC = 0.5              # Half of a cell's 30 m pixels need to be clear to be trusted
+LST_PLAUSIBLE_C = (15.0, 70.0)    # Plausible range of median surface temps
