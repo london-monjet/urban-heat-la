@@ -4,8 +4,7 @@ Writes: data/processed/study_area.geojson   the city boundary
         data/processed/tracts_la.geojson    census tracts that overlap the city
         data/processed/grid_cells.parquet   one row per 90 m cell (center and tract ID)
         data/processed/grid_spec.json       where the grid starts and how big it is
-        outputs/figures/grid_check.png      a picture to check the result
-"""
+        outputs/figures/grid_check.png      a picture to check the result """
 import json
 import math
 

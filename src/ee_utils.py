@@ -1,4 +1,4 @@
-"""Shared Earth Engine start-up"""
+"""Earth Engine start up"""
 
 import ee
 

@@ -42,4 +42,13 @@ CITY_GEOID = "0644000" #City of Los Angeels
 
 #Land surface temp 
 MIN_VALID_FRAC = 0.5              # Half of a cell's 30 m pixels need to be clear to be trusted
-LST_PLAUSIBLE_C = (15.0, 70.0)    # Plausible range of median surface temps
+LST_PLAUSIBLE_C = (15.0, 70.0)    # Plausible range
+
+#Features 
+NLCD_ASSET = "USGS/NLCD_RELEASES/2021_REL/NLCD"                      # impervious surface %, 30 m
+NLCD_YEAR = "2021"                                                   # the 2021 mpervious
+TCC_ASSET = "projects/gtac-data-publish/assets/TCC/Product_Version/2025-6"   # USFS tree canopy cover %, 30 m
+TCC_YEAR = 2024                                                      # last full year before summer 2025
+DEM_ASSET = "COPERNICUS/DEM/GLO30_2024_1"                            # Copernicus 30 m elevation + water mask
+PAD_CELLS = 111                   # extra cells around the grid so "distance to the ocean" is not cut off (~10 km)
+BLOCK_SIZE_M = 2000               # side of the square blocks used for spatial cross-validation 
