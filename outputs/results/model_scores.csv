@@ -1,0 +1,6 @@
+model,spatial_rmse_c,spatial_mae_c,spatial_r2,random_rmse_c,random_r2
+Baseline: city median,4.4376,3.389,-0.0459,4.4311,-0.0428
+Linear regression,2.9489,2.1647,0.5381,2.9205,0.547
+Random forest,1.6941,1.2402,0.8476,1.43,0.8914
+Gradient boosting,1.6811,1.2497,0.8499,1.4715,0.885
+"Gradient boosting, land features only",2.058,1.4509,0.775,1.7314,0.8408

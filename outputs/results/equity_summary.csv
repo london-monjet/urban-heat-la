@@ -1,0 +1,17 @@
+measure,quarter,n_tracts,lst_above_city_f,cooling_10_c
+median_income,Q1 (lowest),244,5.525,1.813
+median_income,Q2,244,4.752,1.757
+median_income,Q3,243,2.272,1.541
+median_income,Q4 (highest),244,-1.466,1.462
+poverty_rate,Q1 (lowest),247,-0.571,1.488
+poverty_rate,Q2,246,2.107,1.531
+poverty_rate,Q3,246,4.303,1.728
+poverty_rate,Q4 (highest),246,5.125,1.831
+pct_people_of_color,Q1 (lowest),247,-2.139,1.415
+pct_people_of_color,Q2,247,2.171,1.479
+pct_people_of_color,Q3,246,4.552,1.614
+pct_people_of_color,Q4 (highest),247,6.273,2.064
+pct_65_plus,Q1 (lowest),247,4.629,1.773
+pct_65_plus,Q2,247,3.483,1.649
+pct_65_plus,Q3,246,3.163,1.656
+pct_65_plus,Q4 (highest),247,-0.423,1.494

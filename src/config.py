@@ -52,3 +52,17 @@ TCC_YEAR = 2024                                                      # last full
 DEM_ASSET = "COPERNICUS/DEM/GLO30_2024_1"                            # Copernicus 30 m elevation + water mask
 PAD_CELLS = 111                   # extra cells around the grid so "distance to the ocean" is not cut off (~10 km)
 BLOCK_SIZE_M = 2000               # side of the square blocks used for spatial cross-validation 
+
+#Model
+N_FOLDS = 5                  # how many times the map is split into train and test blocks
+RANDOM_SEED = 42             # makes every run give the same numbers
+RF_TREES = 100               # trees in the random forest
+
+#Scenarios and Equity
+ACS_YEAR = 2024                     # ACS 5-year estimates (2020-2024)
+CANOPY_DELTAS = (5, 10, 20)         # scenarios: add this many percentage points of tree canopy
+CANOPY_CAP_PCT = 40.0               # never plant a cell above this canopy percentage
+PLANTABLE_MAX_IMPERVIOUS = 90.0     # cells more than 90% paved or roofed get no new trees
+MIN_TRACT_CELLS = 30                # tracts with fewer grid cells inside the city are left out
+HOT_TRACT_PERCENTILE = 0.90         # "hot" means the hottest 10% of tracts
+PRIORITY_WEIGHTS = {"heat": 1 / 3, "vulnerability": 1 / 3, "benefit": 1 / 3}
